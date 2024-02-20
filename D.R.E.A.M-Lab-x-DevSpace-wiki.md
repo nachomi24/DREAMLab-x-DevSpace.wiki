@@ -4,7 +4,7 @@ Welcome to the DREAMLab-x-DevSpace wiki!
 # Nombre del Proyecto
 
 ## Descripción
-Breve descripción del propósito y objetivo del proyecto.
+Se estará realizando una aplicación web que maneje espacios, reservaciones, noticias, y otra información relevante para el D.R.E.A.M Lab
 
 ## Equipo de Desarrollo
 Lista de miembros del equipo con sus roles y responsabilidades.
