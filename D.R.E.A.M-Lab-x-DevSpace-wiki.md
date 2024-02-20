@@ -7,6 +7,12 @@ Welcome to the DREAMLab-x-DevSpace wiki!
 Se estará realizando una aplicación web que maneje espacios, reservaciones, noticias, y otra información relevante para el D.R.E.A.M Lab
 
 ## Equipo de Desarrollo
+* Eugenio Turcott Estrada - Fullstack Developer - 
+* Karen Gutiérrez Solís - Frontend Developer - 
+* Nahomi Daniela Plata Ulate - Fullstack Developer - 
+* Cristina Ríos Olaiz - Backend Developer - 
+* Roberta Giovanna González Canavati - Frontend Developer - 
+
 Lista de miembros del equipo con sus roles y responsabilidades.
 
 ## Requerimientos del Sistema
