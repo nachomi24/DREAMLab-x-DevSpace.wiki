@@ -13,8 +13,6 @@ Se estará realizando una aplicación web que maneje espacios, reservaciones, no
 * Cristina Ríos Olaiz - Backend Developer - 
 * Roberta Giovanna González Canavati - Frontend Developer - 
 
-Lista de miembros del equipo con sus roles y responsabilidades.
-
 ## Requerimientos del Sistema
 ### Requerimientos de Hardware
 - Especificaciones mínimas y recomendadas para el hardware.
