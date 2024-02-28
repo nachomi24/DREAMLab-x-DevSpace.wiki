@@ -31,8 +31,5 @@ Lista de características y funcionalidades del software.
 Historial de versiones del software y notas de actualización.
 Versión 00: 29/02/2024
 
-## Contribuciones y Desarrollo
-Información para los desarrolladores que deseen contribuir al proyecto.
-
 ## Licencia
 Tipo de licencia del software y términos de uso.
