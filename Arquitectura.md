@@ -71,6 +71,8 @@ Suposiciones:
 
 El sistema sigue un estilo de arquitectura cliente-servidor, donde el cliente es una aplicación web y el servidor proporciona servicios RESTful. Se utilizará un patrón arquitectónico MVC (Modelo-Vista-Controlador) para separar la lógica de negocio de la interfaz de usuario.
 
+![Arquitectura](https://ibb.co/gdT2Gvv)
+
 ### 3.2 Descomposición del Sistema
 
 El sistema se descompone en los siguientes subsistemas:
