@@ -69,51 +69,57 @@ Suposiciones:
 * Se asume que los usuarios tienen acceso a una conexión a Internet para utilizar el sistema.
 * Se asume que los usuarios finales tienen dispositivos compatibles con las tecnologías web modernas.
 
-Dependencias:
-
-* 
 
 ## 3. Diseño de la Arquitectura
 
 ### 3.1 Representación Arquitectónica
 
-Describir el modelo arquitectónico elegido para el sistema, incluyendo estilos, patrones y estrategias de diseño utilizados.
+El sistema sigue una arquitectura de cliente-servidor, donde el cliente es una aplicación web y el servidor proporciona servicios RESTful. Se utilizará el estilo arquitectónico MVC (Modelo-Vista-Controlador) para separar la lógica de negocio de la interfaz de usuario.
 
 ### 3.2 Descomposición del Sistema
 
-Detallar la descomposición del sistema en subsistemas y componentes, incluyendo una descripción de la funcionalidad de cada uno.
+El sistema se descompone en los siguientes subsistemas:
+
+* Subsistema de gestión de usuarios.
+* Subsistema de gestión de contenido.
+* Subsistema de búsqueda.
+* Subsistema de administración del sistema.
 
 ### 3.3 Diseño de la Interfaz
 
-Describir las interfaces entre los componentes del sistema, incluyendo tipos de datos, mecanismos de comunicación y protocolos.
+Las interfaces entre los componentes del sistema se basarán en protocolos HTTP para la comunicación entre el cliente y el servidor. Se utilizará JSON como formato de intercambio de datos para las API RESTful. Para la comunicación entre el servidor y los servicios externos, se implementarán mecanismos de autenticación segura basados en tokens.
 
 ### 3.4 Diseño de Datos
 
-Detallar el diseño de la estructura de datos, incluyendo modelos de datos, diagramas de entidad-relación y cualquier consideración de persistencia de datos.
+El diseño de la estructura de datos se basará en un modelo relacional para la persistencia de datos, utilizando un sistema de gestión de bases de datos SQL. Se utilizarán diagramas de entidad-relación para modelar la estructura de la base de datos y garantizar la integridad de los datos
 
 ## 4. Detalles del Diseño
 
 ### 4.1 Detalles de los Componentes del Sistema
 
-Proporcionar una descripción detallada del diseño para cada componente del sistema, incluyendo algoritmos, estados y colaboraciones.
+Se proporcionará una descripción detallada del diseño para cada componente del sistema, incluyendo algoritmos específicos para la gestión de usuarios, gestión de contenido y otras funcionalidades clave. Se describirán los estados y las colaboraciones entre los componentes para garantizar un funcionamiento coherente del sistema.
 
 ### 4.2 Detalles de la Interfaz del Usuario
 
-Describir el diseño de la interfaz de usuario, incluyendo mockups, flujos de usuario y elementos de interacción.
+Se describirá el diseño de la interfaz de usuario, incluyendo mockups de pantalla, flujos de usuario y elementos de interacción como botones, formularios y menús desplegables. Se prestará especial atención a la usabilidad y la accesibilidad para garantizar una experiencia de usuario óptima.
 
 ## 5. Atributos de Calidad del Sistema
 
 ### 5.1 Rendimiento
 
-Describir los requisitos y estrategias de rendimiento, incluyendo tiempos de respuesta y capacidad de procesamiento.
+Los atributos de calidad del sistema incluirán:
+
+* Rendimiento: tiempos de carga rápidos y respuesta eficiente a las solicitudes del usuario.
 
 ### 5.2 Seguridad
 
-Detallar las consideraciones y estrategias de seguridad, incluyendo autenticación, autorización y cifrado.
+* Seguridad: autenticación segura de usuarios y protección de datos sensibles.
+
 
 ### 5.3 Mantenibilidad
 
-Explicar cómo se ha diseñado el sistema para facilitar la mantenibilidad y la extensibilidad.
+
+* Fiabilidad: minimización de errores y fallos del sistema mediante pruebas exhaustivas y monitoreo continuo.
 
 ### 5.4 Otras Consideraciones
 
@@ -127,16 +133,16 @@ https://iso25000.com/index.php/normas-iso-25000/iso-25010
 
 ### 6.1 Problemas Abiertos
 
-Identificar y discutir cualquier problema de diseño que permanezca sin resolver o que requiera decisiones futuras.
+Se identificarán y discutirán cualquier problema de diseño que permanezca sin resolver o que requiera decisiones futuras durante el desarrollo del sistema.
 
 ### 6.2 Riesgos y Mitigaciones
 
-Enumerar los riesgos identificados para el proyecto de diseño y las estrategias para mitigarlos.
+Se enumerarán los riesgos identificados para el proyecto de diseño y se propondrán estrategias para mitigarlos y minimizar su impacto en el desarrollo del sistema.
 
 ### 6.3 Planes Futuros
 
-Esbozar cualquier trabajo futuro previsto para el diseño o desarrollo del sistema.
+Se esbozarán cualquier trabajo futuro previsto para el diseño o desarrollo del sistema, incluyendo mejoras de funcionalidad, optimizaciones de rendimiento y actualizaciones de seguridad.
 
 ### 6.4 Apéndices
 
-Incluir cualquier información adicional relevante, como glosarios, índices y registros de revisiones del documento.
+Se incluirá cualquier información adicional relevante, como glosarios de términos técnicos, índices de contenido y registros de revisiones del documento para garantizar la integridad y la comprensión del SDD.
