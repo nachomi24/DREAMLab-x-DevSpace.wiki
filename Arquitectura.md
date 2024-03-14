@@ -98,23 +98,17 @@ El diseño de la estructura de datos se basará en un modelo relacional para la 
 Se proporcionará una descripción detallada del diseño para cada componente del sistema, incluyendo algoritmos específicos para la gestión de usuarios, gestión de contenido y otras funcionalidades clave. Se describirán los estados y las colaboraciones entre los componentes para garantizar un funcionamiento coherente del sistema.
 
 
-**Frontend**
-En el front end, que es la parte de la aplicación con la que interactúan los usuarios, se utilizan tecnologías web estándar como HTML, CSS y JavaScript. Estas tecnologías se combinan para crear la interfaz de usuario (UI) con la que los usuarios pueden interactuar. HTML (HyperText Markup Language) se utiliza para estructurar el contenido de la página web, CSS (Cascading Style Sheets) se utiliza para diseñar y estilizar visualmente la interfaz de usuario, y JavaScript se utiliza para agregar interactividad y funcionalidad dinámica a la aplicación web.
+ **Frontend:**
+* En el front end, que es la parte de la aplicación con la que interactúan los usuarios, se utilizan tecnologías web estándar como HTML, CSS y JavaScript. Estas tecnologías se combinan para crear la interfaz de usuario (UI) con la que los usuarios pueden interactuar. HTML (HyperText Markup Language) se utiliza para estructurar el contenido de la página web, CSS (Cascading Style Sheets) se utiliza para diseñar y estilizar visualmente la interfaz de usuario, y JavaScript se utiliza para agregar interactividad y funcionalidad dinámica a la aplicación web. Además de estos componentes tradicionales de front end, también tienes un "asistente virtual", que probablemente esté implementado utilizando tecnologías de inteligencia artificial (IA) y procesamiento del lenguaje natural (NLP). Este asistente virtual es responsable de comprender y procesar las consultas de los usuarios, así como de proporcionar respuestas relevantes y útiles.
 
-Además de estos componentes tradicionales de front end, también tienes un "asistente virtual", que probablemente esté implementado utilizando tecnologías de inteligencia artificial (IA) y procesamiento del lenguaje natural (NLP). Este asistente virtual es responsable de comprender y procesar las consultas de los usuarios, así como de proporcionar respuestas relevantes y útiles.
+* **Backend:**
+* En el backend, que es la parte de la aplicación que no es visible para los usuarios finales pero que gestiona la lógica de negocio y la comunicación con otros sistemas, se utiliza un servicio de API REST. Este servicio API REST proporciona un conjunto de endpoints que permiten la comunicación entre el front end y el resto de los componentes del sistema. Este servicio API REST probablemente se comunica con "chaindesk", que parece ser el proveedor de inteligencia artificial (IA) que alimenta el asistente virtual. La comunicación con chaindesk implica enviar consultas desde el servicio API REST y recibir respuestas que contienen información procesada por la IA.
 
-**Backend**
-En el backend, que es la parte de la aplicación que no es visible para los usuarios finales pero que gestiona la lógica de negocio y la comunicación con otros sistemas, se utiliza un servicio de API REST. Este servicio API REST proporciona un conjunto de endpoints que permiten la comunicación entre el front end y el resto de los componentes del sistema.
+**Base de Datos:**
+* La base de datos, que es donde se almacena y gestiona la información de la aplicación, está implementada en un servidor de MySQL. MySQL es un sistema de gestión de bases de datos relacional (RDBMS) que se utiliza comúnmente en aplicaciones web para almacenar datos estructurados de manera eficiente y segura.
 
-Este servicio API REST probablemente se comunica con "chaindesk", que parece ser el proveedor de inteligencia artificial (IA) que alimenta el asistente virtual. La comunicación con chaindesk implica enviar consultas desde el servicio API REST y recibir respuestas que contienen información procesada por la IA.
-
-**Base de Datos**
-La base de datos, que es donde se almacena y gestiona la información de la aplicación, está implementada en un servidor de MySQL. MySQL es un sistema de gestión de bases de datos relacional (RDBMS) que se utiliza comúnmente en aplicaciones web para almacenar datos estructurados de manera eficiente y segura.
-
-**Lógica de Negocio**
-La lógica de negocio de la aplicación parece estar centrada en la reserva de espacios. Esto implica procesar las solicitudes de reserva enviadas por los usuarios, verificar la disponibilidad de los espacios, gestionar las reservas realizadas y, posiblemente, proporcionar funcionalidades adicionales relacionadas con la reserva de espacios, como la visualización de horarios disponibles o la gestión de pagos.
-
-En resumen, esta arquitectura combina tecnologías de frontend y backend para crear una aplicación web interactiva con un asistente virtual alimentado por IA. La lógica de negocio se centra en la reserva de espacios, y la información relevante se almacena y gestiona en una base de datos MySQL.
+ **Lógica de Negocio:**
+* La lógica de negocio de la aplicación parece estar centrada en la reserva de espacios. Esto implica procesar las solicitudes de reserva enviadas por los usuarios, verificar la disponibilidad de los espacios, gestionar las reservas realizadas y, posiblemente, proporcionar funcionalidades adicionales relacionadas con la reserva de espacios, como la visualización de horarios disponibles o la gestión de pagos. En resumen, esta arquitectura combina tecnologías de frontend y backend para crear una aplicación web interactiva con un asistente virtual alimentado por IA. La lógica de negocio se centra en la reserva de espacios, y la información relevante se almacena y gestiona en una base de datos MySQL.
 
 ### 4.2 Detalles de la Interfaz del Usuario
 
