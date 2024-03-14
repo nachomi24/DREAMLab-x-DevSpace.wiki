@@ -25,13 +25,8 @@ El SDD abordará los siguientes aspectos del diseño de software:
 * HTML: HyperText Markup Language
 * CSS: Cascading Style Sheets
 * JSON: JavaScript Object Notation
-* XML: Extensible Markup Language
-* CPU: Unidad Central de Procesamiento
-* RAM: Memoria de Acceso Aleatorio
 * SSL: Capa de Conexión Segura
-* TLS: Capa de Seguridad de Transporte
-* UI: Interfaz de Usuario
-* UX: Experiencia de Usuario
+
 
 ### 1.4 Referencias
 
