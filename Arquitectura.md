@@ -4,41 +4,74 @@
 
 ### 1.1 Propósito
 
-Describir el propósito de este documento de diseño del sistema, su alcance y a quién está destinado.
+En esta propuesta, se presenta un esbozo para el Documento de Descripción del Diseño de Software (SDD) basado en el estándar IEEE 1016. El propósito de este documento es proporcionar una descripción detallada del diseño arquitectónico y de componentes del sistema de software en desarrollo.
 
 ### 1.2 Alcance
 
-Detallar el alcance del sistema o subsistema que el documento cubre.
+El SDD abordará los siguientes aspectos del diseño de software:
+
+* Arquitectura del sistema: descripción de la estructura general del sistema y las relaciones entre sus componentes.
+* Diseño detallado de componentes: descripción de cada componente del sistema, incluyendo su funcionalidad, interfaces, y relaciones con otros componentes.
+* Consideraciones de rendimiento y escalabilidad.
+* Estrategias de prueba y validación del diseño.
 
 ### 1.3 Definiciones, Acrónimos y Abreviaturas
 
-Proporcionar definiciones para todos los términos, acrónimos y abreviaturas utilizados en el documento para asegurar que todos los lectores interpreten la información de manera uniforme.
+* SDD: Documento de Descripción del Diseño de Software
+* IEEE: Instituto de Ingenieros Eléctricos y Electrónicos
+* API: Interfaz de Programación de Aplicaciones
+* GUI: Interfaz Gráfica de Usuario
+* SQL: Structured Query Language
+* HTML: HyperText Markup Language
+* CSS: Cascading Style Sheets
+* JSON: JavaScript Object Notation
+* XML: Extensible Markup Language
+* CPU: Unidad Central de Procesamiento
+* RAM: Memoria de Acceso Aleatorio
+* SSL: Capa de Conexión Segura
+* TLS: Capa de Seguridad de Transporte
+* UI: Interfaz de Usuario
+* UX: Experiencia de Usuario
 
 ### 1.4 Referencias
 
-Listar todos los documentos referenciados en el SDD. Incluir títulos y fechas de publicación.
+1. "ISO/IEC 25010:2011 Systems and software engineering -- Systems and software Quality Requirements and Evaluation (SQuaRE) -- System and software quality models", International Organization for Standardization (ISO), 2011.
+
+2. "IEEE Std 1016-2009 - IEEE Standard for Information Technology--Systems Design--Software Design Descriptions", IEEE Computer Society, 2009.
 
 ### 1.5 Resumen
 
-Ofrecer un resumen del SDD, incluyendo las principales decisiones de diseño y arquitectura que se detallarán en el documento.
+El Documento de Descripción del Diseño de Software (SDD) proporciona una visión detallada del diseño arquitectónico y de componentes del sistema en desarrollo. Se detallan las funciones del producto, la arquitectura del sistema, las interfaces, el diseño de datos y otros aspectos clave del diseño. También se abordan los atributos de calidad del sistema, como el rendimiento, la seguridad y la mantenibilidad. Además, se identifican problemas abiertos, riesgos y planes futuros para el desarrollo del sistema.
 
 ## 2. Descripción General del Sistema
 
 ### 2.1 Perspectiva del Producto
 
-Explicar cómo se integra el sistema en un entorno más amplio. Identificar los sistemas/límites de interfaz.
+El sistema se integra en un entorno más amplio como una aplicación independiente que puede interactuar con otros sistemas a través de interfaces definidas. Las interfaces de usuario proporcionarán acceso a las funciones del sistema, mientras que las interfaces de programación de aplicaciones (API) permitirán la integración con sistemas externos.
 
 ### 2.2 Funciones del Producto
 
-Resumir las principales funciones que el sistema debe realizar o a las que debe contribuir.
+Las principales funciones del sistema incluyen:
+
+* Gestión de usuarios: registro, autenticación y gestión de perfiles.
+* Gestión de contenido: creación, edición y eliminación de contenido multimedia.
+* Funcionalidades de búsqueda: búsqueda avanzada y filtrado de contenido.
+* Administración del sistema: control de permisos, estadísticas y configuraciones.
 
 ### 2.3 Características y Restricciones del Usuario
 
-Describir las características demográficas y las restricciones de los usuarios finales.
+Las características demográficas de los usuarios finales incluyen una amplia variedad de edades y niveles de habilidad técnica. Se espera que el sistema sea intuitivo y fácil de usar, con una interfaz de usuario clara y accesible. Las restricciones de los usuarios finales pueden incluir limitaciones de ancho de banda, dispositivos de pantalla pequeña y necesidades de accesibilidad.
 
 ### 2.4 Suposiciones y Dependencias
 
-Enumerar cualquier suposición hecha durante el diseño del sistema y cualquier dependencia externa.
+Suposiciones:
+
+* Se asume que los usuarios tienen acceso a una conexión a Internet para utilizar el sistema.
+* Se asume que los usuarios finales tienen dispositivos compatibles con las tecnologías web modernas.
+
+Dependencias:
+
+* 
 
 ## 3. Diseño de la Arquitectura
 
