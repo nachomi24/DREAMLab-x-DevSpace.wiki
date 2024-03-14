@@ -23,7 +23,9 @@ El frontend está desarrollado con HTML/CSS y Javascript. Al momento que el usua
 git clone https://github.com/nachomi24/DREAMLab-x-DevSpace.
 2. Acceder al directorio del proyecto usando el comando 'cd'. 
 cd 'Bot'.
-3. Instalar dependencias. Descarfar flask (si es que no está instalado) escribiendo el comano 'npm install flask' en la terminal.
+3. Instalar dependencias. 
+3.1 Descargarar flask (si es que no está instalado) escribiendo el comando 'npm install flask' en la terminal.
+3.2 Descargar la librería de Python requests (si es que no está instalado) escribiendo el comando 'npm install requests' en la terminal.
 4. Correr el archivo api.py utilizando el comando 'python api.py'. 
 5. Abrir cualquier navegador WEB e ingresar a la dirección localhost:5000
 
