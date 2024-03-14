@@ -71,7 +71,8 @@ Suposiciones:
 
 El sistema sigue un estilo de arquitectura cliente-servidor, donde el cliente es una aplicación web y el servidor proporciona servicios RESTful. Se utilizará un patrón arquitectónico MVC (Modelo-Vista-Controlador) para separar la lógica de negocio de la interfaz de usuario.
 
-![Arquitectura](https://ibb.co/gdT2Gvv)
+![WhatsApp Image 2024-03-14 at 12 44 33 PM](https://github.com/nachomi24/DREAMLab-x-DevSpace/assets/133695631/1f6dd40f-c4bd-407c-bc63-02be34d58416)
+
 
 ### 3.2 Descomposición del Sistema
 
