@@ -25,7 +25,7 @@ git clone https://github.com/nachomi24/DREAMLab-x-DevSpace.
 cd 'Bot'.
 3. Instalar dependencias. Descarfar flask (si es que no está instalado) escribiendo el comano 'npm install flask' en la terminal.
 4. Correr el archivo api.py utilizando el comando 'python api.py'. 
-5. Abrir el archivo 'bot.html'.
+5. Abrir cualquier navegador WEB e ingresar a la dirección localhost:5000
 
 ## Uso
 No comercial, propiedad de estudiantes.
