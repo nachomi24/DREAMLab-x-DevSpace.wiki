@@ -90,6 +90,8 @@ Las interfaces entre los componentes del sistema se basarán en protocolos HTTP 
 ### 3.4 Diseño de Datos
 
 El diseño de la estructura de datos se basará en un modelo relacional para la persistencia de datos, utilizando un sistema de gestión de bases de datos SQL. Se utilizarán diagramas de entidad-relación para modelar la estructura de la base de datos y garantizar la integridad de los datos
+![ERD DevsSpaceCo](https://github.com/nachomi24/DREAMLab-x-DevSpace/assets/100954679/17c17a41-e661-4639-9844-0816493d8671)
+
 
 ## 4. Detalles del Diseño
 
