@@ -7,13 +7,17 @@ Welcome to the DREAMLab-x-DevSpace wiki!
 
 ### Requerimientos de Software
 - Sistema operativo compatible.
-- Flask (v.3.0.2)
+- FastAPI (v.0.109.2)
+- OpenAI (v.1.23.3)
+- Azure
+- React (v.18.2.0)
+- MySQL
 - Python (v.3.0)
 
 ## Arquitectura del Sistema
 ### Componentes Principales
-Los módulos principales de la arquitecutra son HTML/CSS, Javascript, API REST; Chaindesk.AI, Python, y MySQL.
-El frontend está desarrollado con HTML/CSS y Javascript. Al momento que el usuario interactúa con el bot se hace una petición de la API para conectarse a la Inteligencia Artificial del mismo bot. La API etá desarrollada en Python y hace peticione a la Inteligencia Artifical de Chaidesk.AI, cuando el sistema guarda la información en la base de datos esto se hace por medio queries MySQL. 
+Los módulos principales de la arquitecutra son React, FastAPI, Azure, CpenAI, Python, y MySQL.
+El frontend está desarrollado con React. Al momento que el usuario interactúa con el bot se hace una petición mediante FastAPI para conectarse a la Inteligencia Artificial del mismo bot. La API etá desarrollada en Python y hace peticiones a la Inteligencia Artifical de OpenAI, cuando el sistema guarda la información en la base de datos esto se hace por medio queries MySQL. 
 
 ### Diagrama de Arquitectura
 ![image](https://github.com/nachomi24/DREAMLab-x-DevSpace/assets/66391621/85303282-2e61-491e-b63a-cf35884652c5)
