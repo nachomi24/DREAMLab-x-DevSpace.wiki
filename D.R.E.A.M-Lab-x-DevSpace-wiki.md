@@ -13,6 +13,7 @@ Welcome to the DREAMLab-x-DevSpace wiki!
 - React (v.18.2.0)
 - MySQL
 - Python (v.3.0)
+- Cypress (v.18.15.0)
 
 ## Arquitectura del Sistema
 ### Componentes Principales
@@ -20,18 +21,11 @@ Los módulos principales de la arquitecutra son React, FastAPI, Azure, CpenAI, P
 El frontend está desarrollado con React. Al momento que el usuario interactúa con el bot se hace una petición mediante FastAPI para conectarse a la Inteligencia Artificial del mismo bot. La API etá desarrollada en Python y hace peticiones a la Inteligencia Artifical de OpenAI, cuando el sistema guarda la información en la base de datos esto se hace por medio queries MySQL. 
 
 ### Diagrama de Arquitectura
-![image](https://github.com/nachomi24/DREAMLab-x-DevSpace/assets/66391621/85303282-2e61-491e-b63a-cf35884652c5)
+<img width="619" alt="image" src="https://github.com/nachomi24/DREAMLab-x-DevSpace/assets/66391621/1b892a91-c9ba-472d-8838-ace4aa285865">
 
 ## Instalación
-1. Clonar el repositorio: Abrir una terminal o línea de comandos y utilizar el comando 'git clone' seguido de la URL del repositorio. 
-git clone https://github.com/nachomi24/DREAMLab-x-DevSpace.
-2. Acceder al directorio del proyecto usando el comando 'cd'. 
-cd 'Bot'.
-3. Instalar dependencias. 
-3.1 Descargarar flask (si es que no está instalado) escribiendo el comando 'pip3 install flask' en la terminal.
-3.2 Descargar la librería de Python requests (si es que no está instalado) escribiendo el comando 'pip3 install requests' en la terminal.
-4. Correr el archivo api.py utilizando el comando 'python api.py'. 
-5. Abrir cualquier navegador WEB e ingresar a la dirección localhost:5000
+Hacer referencia al siguiente manueal de instalación https://drive.google.com/file/d/1EAK7wT0NKBFbWVWD53g4h_z6NRGIrPuC/view?usp=drive_link
+
 
 ## Uso
 No comercial, propiedad de estudiantes.
